@@ -52,7 +52,7 @@ Durante o desenvolvimento, foram praticados conceitos importantes:
 **1.** Clone o repositório:
 
 ```bash
-git clone (https://github.com/josemmiguel727/estoque-python)
+git clone https://github.com/josemmiguel727/estoque-python
 ```
 
 **2.** Entre na pasta do projeto:
