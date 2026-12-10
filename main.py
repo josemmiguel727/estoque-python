@@ -1,5 +1,6 @@
 import json
 
+
 print('-' * 15)
 print('ESTOQUE')
 print('-'* 15)
