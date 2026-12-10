@@ -1,10 +1,3 @@
-#5. Primeiro desafio — Estrutura e cadastro
-#Comece criando:
-#- Uma lista vazia chamada lista_de_produtos.
-#- Uma função cadastrar_produto().
-#- A função deve pedir nome, preço e quantidade.
-#- Deve retornar um dicionário com os três dados.
-#- Crie uma função apresentar_produto(produto) para exibir as informações.
 import json
 
 print('-' * 15)
